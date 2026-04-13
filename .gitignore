@@ -1,207 +1,328 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
-*$py.class
 
-# C extensions
-*.so
 
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# PyInstaller
-#  Usually these files are written by a python script from a template
-#  before PyInstaller builds the exe, so as to inject date/other infos into it.
-*.manifest
-*.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py.cover
-.hypothesis/
-.pytest_cache/
-cover/
-
-# Translations
-*.mo
-*.pot
-
-# Django stuff:
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-
-# Flask stuff:
-instance/
-.webassets-cache
-
-# Scrapy stuff:
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
-# PyBuilder
-.pybuilder/
-target/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
-# pyenv
-#   For a library or package, you might want to ignore these files since the code is
-#   intended to run in multiple environments; otherwise, check them in:
-# .python-version
-
-# pipenv
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
 #   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   For a library or package, you might want to ignore these files since the code is
+#   For a library or package, you might want to ignore these files since the code is
 #   However, in case of collaboration, if having platform-specific dependencies or dependencies
-#   having no cross-platform support, pipenv may install dependencies that don't work, or not
-#   install all needed dependencies.
-#Pipfile.lock
-
-# UV
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
 #   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
 #   This is especially recommended for binary packages to ensure reproducibility, and is more
-#   commonly ignored for libraries.
-#uv.lock
-
-# poetry
-#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
 #   This is especially recommended for binary packages to ensure reproducibility, and is more
 #   commonly ignored for libraries.
-#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
-#poetry.lock
-#poetry.toml
-
-# pdm
-#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
-#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   commonly ignored for libraries.
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
 #   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
-#pdm.lock
-#pdm.toml
-.pdm-python
-.pdm-build/
-
-# pixi
-#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
-#pixi.lock
-#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   https://pdm.fming.dev/#use-with-ide
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
 #   in the .venv directory. It is recommended not to include this directory in version control.
-.pixi
-
-# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
-__pypackages__/
-
-# Celery stuff
-celerybeat-schedule
-celerybeat.pid
-
-# SageMath parsed files
-*.sage.py
-
-# Environments
-.env
-.envrc
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
-# Spyder project settings
-.spyderproject
-.spyproject
-
-# Rope project settings
-.ropeproject
-
-# mkdocs documentation
-/site
-
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pyre type checker
-.pyre/
-
-# pytype static type analyzer
-.pytype/
-
-# Cython debug symbols
-cython_debug/
-
-# PyCharm
+#   in version control.
+#   install all needed dependencies.
+#   install all needed dependencies.
+#   intended to run in multiple environments; otherwise, check them in:
+#   intended to run in multiple environments; otherwise, check them in:
+#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   pdm stores project-wide configurations in .pdm.toml, but it is recommended to not include it
+#  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
-#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#  Usually these files are written by a python script from a template
+#  Usually these files are written by a python script from a template
+#  Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore 
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
+#  and can be added to the global gitignore or merged into this file.  For a more nuclear
+#  and can be added to the global gitignore or merged into this file. However, if you prefer, 
+#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+#  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
-#.idea/
-
+#  option try uncommenting the following.
+#  refer to https://docs.cursor.com/context/ignore-files
+#  that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
+#  you could uncomment the following to ignore the entire vscode folder
+# .idea/
+# .python-version
+# .python-version
+# .vscode/
 # Abstra
 # Abstra is an AI-powered process automation framework.
-# Ignore directories containing user credentials, local state, and settings.
-# Learn more at https://abstra.io/docs
-.abstra/
-
-# Visual Studio Code
-#  Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore 
-#  that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
-#  and can be added to the global gitignore or merged into this file. However, if you prefer, 
-#  you could uncomment the following to ignore the entire vscode folder
-# .vscode/
-
-# Ruff stuff:
-.ruff_cache/
-
-# PyPI configuration file
-.pypirc
-
+# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL files
+# C extensions
+# C extensions
+# Celery stuff
+# Celery stuff
 # Cursor
-#  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
-#  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
-#  refer to https://docs.cursor.com/context/ignore-files
+# Cython debug symbols
+# Cython debug symbols
+# Distribution / packaging
+# Distribution / packaging
+# Django stuff:
+# Django stuff:
+# Editor temporary files
+# Environments
+# Environments
+# Flask stuff:
+# Flask stuff:
+# IPython
+# IPython
+# Ignore directories containing user credentials, local state, and settings.
+# Installer logs
+# Installer logs
+# Jupyter Notebook
+# Jupyter Notebook
+# Learn more at https://abstra.io/docs
+# Log files
+# Marimo
+# OS generated files
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+# PyBuilder
+# PyBuilder
+# PyCharm
+# PyCharm
+# PyInstaller
+# PyInstaller
+# PyPI configuration file
+# Pyre type checker
+# Pyre type checker
+# Rope project settings
+# Rope project settings
+# Ruff stuff:
+# SageMath parsed files
+# SageMath parsed files
+# Scrapy stuff:
+# Scrapy stuff:
+# Sensitive data
+# Sphinx documentation
+# Sphinx documentation
+# Spyder project settings
+# Spyder project settings
+# Translations
+# Translations
+# UV
+# Unit test / coverage reports
+# Unit test / coverage reports
+# VSCode
+# Visual Studio Code
+# mkdocs documentation
+# mkdocs documentation
+# mypy
+# mypy
+# pdm
+# pdm
+# pipenv
+# pipenv
+# pixi
+# poetry
+# poetry
+# pyenv
+# pyenv
+# pytype static type analyzer
+# pytype static type analyzer
+#.idea/
+#Pipfile.lock
+#Pipfile.lock
+#pdm.lock
+#pdm.lock
+#pdm.toml
+#pixi.lock
+#poetry.lock
+#poetry.lock
+#poetry.toml
+#uv.lock
+*$py.class
+*$py.class
+*.cover
+*.cover
+*.crt
+*.csr
+*.egg
+*.egg
+*.egg-info/
+*.egg-info/
+*.key
+*.log
+*.log
+*.manifest
+*.manifest
+*.mo
+*.mo
+*.pem
+*.pot
+*.pot
+*.py,cover
+*.py.cover
+*.py[cod]
+*.py[codz]
+*.sage.py
+*.sage.py
+*.so
+*.so
+*.spec
+*.spec
+*.swo
+*.swp
+*~
+.DS_Store
+.DS_Store?
+.Python
+.Python
+.Spotlight-V100
+.Trashes
+.\#*
+._*
+.abstra/
+.cache
+.cache
+.coverage
+.coverage
+.coverage.*
+.coverage.*
 .cursorignore
 .cursorindexingignore
-
-# Marimo
-marimo/_static/
-marimo/_lsp/
+.dmypy.json
+.dmypy.json
+.eggs/
+.eggs/
+.env
+.env
+.envrc
+.hypothesis/
+.hypothesis/
+.installed.cfg
+.installed.cfg
+.ipynb_checkpoints
+.ipynb_checkpoints
+.mypy_cache/
+.mypy_cache/
+.nox/
+.nox/
+.pdm-build/
+.pdm-python
+.pdm.toml
+.pixi
+.pybuilder/
+.pybuilder/
+.pypirc
+.pyre/
+.pyre/
+.pytest_cache/
+.pytest_cache/
+.pytype/
+.pytype/
+.ropeproject
+.ropeproject
+.ruff_cache/
+.scrapy
+.scrapy
+.spyderproject
+.spyderproject
+.spyproject
+.spyproject
+.tox/
+.tox/
+.venv
+.venv
+.vscode/
+.webassets-cache
+.webassets-cache
+/site
+/site
+ENV/
+ENV/
+MANIFEST
+MANIFEST
+Thumbs.db
+\#*
 __marimo__/
+__pycache__/
+__pycache__/
+__pypackages__/
+__pypackages__/
+build/
+build/
+celerybeat-schedule
+celerybeat-schedule
+celerybeat.pid
+celerybeat.pid
+cover/
+cover/
+coverage.xml
+coverage.xml
+cython_debug/
+cython_debug/
+db.sqlite3
+db.sqlite3
+db.sqlite3-journal
+db.sqlite3-journal
+develop-eggs/
+develop-eggs/
+dist/
+dist/
+dmypy.json
+dmypy.json
+docs/_build/
+docs/_build/
+downloads/
+downloads/
+eggs/
+eggs/
+ehthumbs.db
+env.bak/
+env.bak/
+env/
+env/
+htmlcov/
+htmlcov/
+instance/
+instance/
+ipython_config.py
+ipython_config.py
+lib/
+lib/
+lib64/
+lib64/
+local_settings.py
+local_settings.py
+marimo/_lsp/
+marimo/_static/
+nosetests.xml
+nosetests.xml
+parts/
+parts/
+pip-delete-this-directory.txt
+pip-delete-this-directory.txt
+pip-log.txt
+pip-log.txt
+profile_default/
+profile_default/
+sdist/
+sdist/
+secrets.env
+share/python-wheels/
+share/python-wheels/
+target/
+target/
+var/
+var/
+venv.bak/
+venv.bak/
+venv/
+venv/
+wheels/
+wheels/
